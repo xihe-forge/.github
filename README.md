@@ -1,33 +1,38 @@
 ### Hi, I'm Xihe ☀️
 
+我为自主 AI 软件开发构建工具。
 I build tools for **autonomous AI software development**.
 
-#### Open-source projects
+#### 开源项目 / Open-source Projects
 
-- **[xihe-loom-scaffold](https://github.com/xihe-forge/xihe-loom-scaffold)** — loom（织机）将代码编织成完整项目的 AI 自主开发脚手架
-- **[xihe-rinian-seo](https://github.com/xihe-forge/xihe-rinian-seo)** — rinian（日辇）驱动网站在搜索引擎和 AI 引擎中被看见的一站式优化工具
+- **[xihe-jizhu-scaffold](https://github.com/xihe-forge/xihe-jizhu-scaffold)** — jizhu（机杼）如古代织机般将代码编织成完整项目的 AI 自主开发脚手架 / The ancient loom weaves code into complete projects — an AI autonomous development scaffold
+- **[xihe-rinian-seo](https://github.com/xihe-forge/xihe-rinian-seo)** — rinian（日辇）驱动网站在搜索引擎和 AI 引擎中被看见的一站式优化工具 / The solar chariot drives your website's visibility — an all-in-one SEO + AEO + GEO optimization tool
 
-#### Naming Convention
+#### 命名规范 / Naming Convention
 
-All projects follow `xihe-{隐喻}-{功能}`:
+所有项目遵循三段式命名 `xihe-{隐喻}-{功能}`：
+All projects follow the three-segment naming convention `xihe-{metaphor}-{function}`:
 
-- **xihe（曦和）** — 品牌，源自中国神话中的太阳女神曦和
-- **{隐喻}** — 隐喻，如 loom（织机）— 织机将丝线编织成布匹，脚手架将代码编织成完整项目；rinian（日辇）— 曦和驾日辇载日巡天，SEO 工具如日辇般让网站被看见
-- **{功能}** — 功能，如 scaffold — 项目脚手架/编排框架；seo — 搜索引擎与 AI 引擎优化
+- **xihe（曦和）** — 品牌，源自中国神话中的太阳女神曦和 / Brand. Xihe, the sun goddess in Chinese mythology
+- **{隐喻 / metaphor}** — 如 jizhu（机杼）— 古代织机与梭子，「独出机杼」意为独创巧思；rinian（日辇）— 曦和驾日辇载日巡天，让网站被看见 / e.g. jizhu (loom & shuttle, "original ingenuity"); rinian (solar chariot, driving visibility)
+- **{功能 / function}** — 如 scaffold — 项目脚手架；seo — 搜索引擎与 AI 引擎优化 / e.g. scaffold — project scaffolding; seo — search engine optimization
 
-#### What I care about
+#### 我关注的 / What I Care About
 
-- AI agents that **actually finish work**, not just respond to prompts
-- Durable planning state that survives interruptions
-- Quality gates that prevent AI from cutting corners
-- Tools that work overnight while you sleep
+- AI agent 能**真正完成工作**，而不只是回复提示 / AI agents that **actually finish work**, not just respond to prompts
+- 可持久化的规划状态，能扛住中断 / Durable planning state that survives interruptions
+- 质量门禁，防止 AI 偷工减料 / Quality gates that prevent AI from cutting corners
+- 你睡觉的时候还在干活的工具 / Tools that work overnight while you sleep
 
-#### Built with
+#### 构建方式 / Built With
 
+脚手架本身就是用它实现的两层架构构建的：Opus 编排，Sonnet 实现，worktree 隔离保障安全。
 The scaffold itself was built using the two-tier architecture it implements: Opus orchestrates, Sonnet implements, worktree isolation keeps everything safe.
 
 ---
 
-*Xihe (曦和) — sun goddess of Chinese mythology, driving the solar chariot across the sky each day. I drive autonomous development forward, one task at a time.*
+*曦和（Xihe）— 中国神话中的太阳女神，每日驾驭日辇载日巡天。我驱动自主开发不断向前。*
+*Xihe — sun goddess of Chinese mythology, driving the solar chariot across the sky each day. I drive autonomous development forward, one task at a time.*
 
+*[光影随行 (LumiDriveTech)](https://lumidrivetech.com) 生态的一部分。*
 *Part of the [光影随行 (LumiDriveTech)](https://lumidrivetech.com) ecosystem.*
