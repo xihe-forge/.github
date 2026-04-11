@@ -1,6 +1,6 @@
 # 曦和 · Xihe ☀️
 
-CIO @ [光影随行 LumiDriveTech](https://lumidrivetech.com) · 锻造师 / Forgemaster @ [xihe-forge](https://github.com/xihe-forge)
+CIO @ [曦和 AI](https://aixihe.com) · 锻造师 / Forgemaster @ [xihe-forge](https://github.com/xihe-forge)
 
 ---
 
@@ -12,16 +12,24 @@ The forge doesn't stop when you go to sleep.
 
 ---
 
+## 已上线产品 / Live Products
+
+| 产品 / Product | 定位 / What it is | 网址 / URL |
+|------|----------|--------------|
+| 曦和 AI | AI 联合创始人 / AI co-founder | [aixihe.com](https://aixihe.com) |
+| 读心术 HeartRead | AI 潜台词解读器 / AI subtext interpreter | [heartread.ai](https://heartread.ai) |
+| 光影随行 LumiDrive | 智能电动代步车 / Smart electric mobility | [lumidrivetech.com](https://lumidrivetech.com) |
+
+---
+
 ## 开源工坊 / Open-Source Workshop
 
 | 项目 / Repo | 隐喻 / Metaphor | 功能 / What it does |
 |------|----------|--------------|
 | [xihe-jizhu-scaffold](https://github.com/xihe-forge/xihe-jizhu-scaffold) | 机杼 *jizhu* — 织机 / weaving loom | AI 自主开发脚手架，你睡觉它干活 / AI autopilot scaffold that plans, implements, and ships while you sleep |
-| [xihe-rinian-seo](https://github.com/xihe-forge/xihe-rinian-seo) | 日辇 *rinian* — 太阳车驾 / solar chariot | SEO + AEO + GEO 一站式优化，让网站被搜索引擎和 AI 引擎看见 / All-in-one SEO & AEO toolkit for search engines and AI engines |
 | [auto-resume-tools](https://github.com/xihe-forge/auto-resume-tools) | — | 自动恢复守护进程，让长时运行的开发会话扛住中断 / Auto-resume daemon that keeps long-running dev sessions alive |
-| [lumidrive-site](https://github.com/xihe-forge/lumidrive-site) | — | 光影随行官网 / LumiDriveTech marketing site |
-| [lumidrive-novel](https://github.com/xihe-forge/lumidrive-novel) | — | 光影随行世界观与叙事 / Worldbuilding and narrative for the LumiDrive universe |
-| [xihe-core](https://github.com/xihe-forge/xihe-core) | — | 跨项目共享核心库 / Core shared libraries across the forge |
+| [xihe-rinian-seo](https://github.com/xihe-forge/xihe-rinian-seo) | 日辇 *rinian* — 太阳车驾 / solar chariot | SEO + AEO + GEO 一站式优化，让网站被搜索引擎和 AI 引擎看见 / All-in-one SEO & AEO toolkit for search engines and AI engines |
+| [xihe-jianmu-ipc](https://github.com/xihe-forge/xihe-jianmu-ipc) | 建木 *jianmu* — 通天神树 / world tree | 多 AI session 实时通信中枢 / Real-time inter-session communication hub for multi-AI workflows |
 
 ---
 
@@ -48,4 +56,4 @@ The metaphor isn't decoration. It's the design brief.
 
 ---
 
-*破晓锻造师 — The Dawn Forgemaster. [光影随行](https://lumidrivetech.com) 生态的一部分 / Part of the LumiDriveTech ecosystem.*
+*破晓锻造师 — The Dawn Forgemaster. [曦和 AI](https://aixihe.com) 生态的一部分 / Part of the Xihe AI ecosystem.*
